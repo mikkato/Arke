@@ -95,9 +95,13 @@ RestartApplications=no
 ; translations in some versions).
 #define ZhTw FileExists(CompilerPath + "Languages\ChineseTraditional.isl")
 #define ZhCn FileExists(CompilerPath + "Languages\ChineseSimplified.isl")
+#define Ru FileExists(CompilerPath + "Languages\Russian.isl")
 
 [Languages]
 Name: "en"; MessagesFile: "compiler:Default.isl"
+#if Ru
+Name: "ru"; MessagesFile: "compiler:Languages\Russian.isl"
+#endif
 #if ZhTw
 Name: "zhtw"; MessagesFile: "compiler:Languages\ChineseTraditional.isl"
 #endif
@@ -116,6 +120,9 @@ zhtw.KeepSettings=要保留 Arke 的設定、釘選的資料夾和工作區，�
 #endif
 #if ZhCn
 zhcn.KeepSettings=要保留 Arke 的设置、固定的文件夹和工作区，下次安装时继续使用吗？
+#endif
+#if Ru
+ru.KeepSettings=Сохранить параметры Arke, закреплённые папки и рабочие области для следующего запуска?
 #endif
 
 [Tasks]
